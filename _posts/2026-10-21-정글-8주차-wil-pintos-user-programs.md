@@ -8,7 +8,7 @@ description: >-
   Pintos User Programs를 학습하는 동안 겪은 어려움과
   공부 방향을 어떻게 잡을까에 대한 고민
 image:
-  path: /assets/understand.png
+  path: /assets/jungle.png
 mermaid: true
 ---
 
